@@ -1,0 +1,68 @@
+h1{
+    text-align: center;
+}
+
+p::first-line {
+    font-size: 3em;
+    font-family: "Old English Text MT", "Goudy OLd Style", serif;
+    float: left;
+    line-height: 0.5;
+    margin-right: 8px;
+    color: darkred;
+}
+
+::selection {
+    background: yellow;
+    color: red;
+}
+
+.servicios {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/*flecha antes del título */
+.servicios::before{
+    content: "--->";
+    color:blue;
+}
+/*flecha después del título */
+.servicios::after{
+    content: "<---";
+    color:green;
+}
+
+a:link {
+    color:green;
+}
+
+a:visited {
+    color:purple;
+}
+
+a:hover {
+    color:red;
+}
+a:active {
+    color:orange;
+}
+
+ol li:nth-child(even){
+    background-color: darkgray;
+}
+
+ol li:nth-child(odd){
+    background-color: grey;
+}
+
+ol li::before{
+    content:"==>"
+}
+
+ol li:hover{
+    background-color: azure;
+}
+ol li.hecha::after{
+    content:"\/"
+}

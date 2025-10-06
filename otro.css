@@ -1,0 +1,11 @@
+dic > p {
+    color:green;
+}
+
+h2 + p {
+    color:palevioletred;
+}
+
+h2 ~ p {
+    color:coral
+}
